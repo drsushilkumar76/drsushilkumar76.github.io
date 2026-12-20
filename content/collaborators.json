@@ -1,0 +1,46 @@
+{
+  "collaborators": [
+    {
+      "name": "Dr. Charu Singh",
+      "designation": "",
+      "institution": "Indian Space Research Organisation (ISRO): Indian Institute of Remote Sensing (IIRS), Dehradun",
+      "address": "4, Kalidas Road,\nDehradun – 248001, Uttarakhand, India",
+      "url": "https://www.iirs.gov.in"
+    },
+    {
+      "name": "Dr. Ashish Routray",
+      "designation": "Scientist ‘G’",
+      "institution": "National Centre for Medium Range Weather Forecasting (NCMRWF), Ministry of Earth Sciences",
+      "address": "A-50, Sector 62,\nNoida – 201309, Uttar Pradesh, India",
+      "url": "https://www.ncmrwf.gov.in"
+    },
+    {
+      "name": "Prof. Jagabandhu Panda",
+      "designation": "",
+      "institution": "National Institute of Technology (NIT) Rourkela",
+      "address": "Rourkela – 769008,\nOdisha, India",
+      "url": "https://www.nitrkl.ac.in"
+    },
+    {
+      "name": "Prof. Manoj Thakur",
+      "designation": "",
+      "institution": "Indian Institute of Technology (IIT) Mandi",
+      "address": "Kamand,\nMandi – 175075, Himachal Pradesh, India",
+      "url": "https://www.iitmandi.ac.in"
+    },
+    {
+      "name": "Dr. Subrat Kumar Panda",
+      "designation": "",
+      "institution": "Central University of Rajasthan (CURAJ)",
+      "address": "NH-8, Bandarsindri,\nTehsil Kishangarh, District Ajmer,\nRajasthan – 305817, India",
+      "url": "https://www.curaj.ac.in"
+    },
+    {
+      "name": "Dr. Vivek Singh",
+      "designation": "Scientist ‘E’",
+      "institution": "Indian Institute of Tropical Meteorology (IITM), New Delhi Branch",
+      "address": "",
+      "url": ""
+    }
+  ]
+}

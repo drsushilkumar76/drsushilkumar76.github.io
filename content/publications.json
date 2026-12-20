@@ -1,0 +1,376 @@
+{
+  "publications": [
+    {
+      "type": "Journal",
+      "title": "Reanalysis dataset-driven assessment of super cyclonic storm Fani and extremely severe cyclonic storm Amphan over the Bay of Bengal, India",
+      "venue": "Journal of the Indian Geophysical Union",
+      "details": "Aug 2026, Vol.30, No.5, pp.392–402",
+      "year": "2026",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Impact of All-Sky SAPHIR Brightness Temperature Assimilation Using WRF Model for the Simulation of Tropical Cyclone Ockhi",
+      "venue": "Meteorology and Atmospheric Physics",
+      "details": "July 2026 ,Vol.138, No. 5 pp. 66",
+      "year": "2026",
+      "role": "Co-author"
+    },
+    {
+      "type": "Conference",
+      "title": "Climate Analysis of Temperature Over National Capital Region (NCR) Using ERA5 Data",
+      "venue": "Proceedings of ICISESSC 2026; IEEE, USA",
+      "details": "June 2026",
+      "year": "2026",
+      "role": "Co-author"
+    },
+    {
+      "type": "Conference",
+      "title": "Numerical Simulation of Thunderstorm Events Using WRF–ARW Model Over Uttar Pradesh, India During Pre-Monsoon",
+      "venue": "Proceedings of IC3ECSBHI 2026; IEEE, USA",
+      "details": "Feb 2026",
+      "year": "2026",
+      "role": "Co-author",
+      "doi": "10.1109/IC3ECSBHI67834.2026.11469024"
+    },
+    {
+      "type": "Journal",
+      "title": "Estimating the Influence of Cumulus Parametrization Schemes in Simulation of Super Cyclonic Storm 'Amphan' over the Bay of Bengal using WRF-ARW Model",
+      "venue": "Indian Journal of Pure and Applied Physics (CSIR-NIScPR)",
+      "details": "Oct 2025, Vol. 63, No. 10",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.56042/ijpap.v63i10.11386"
+    },
+    {
+      "type": "Journal",
+      "title": "Diagnostic Study of Monsoon-Linked Rainfall Events: Unraveling the Role of Monsoon Low Pressure Systems across the Indian Subcontinent",
+      "venue": "Earth Systems and Environment",
+      "details": "July 2025, Vol. 9, No. 5 pp. 3651-3664",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.1007/s41748-025-00706-y"
+    },
+    {
+      "type": "Journal",
+      "title": "Tropical Cyclones Across Global Basins: Dynamics, Tracking Algorithms, Forecasting, and Emerging Scientometric Research Trends",
+      "venue": "Meteorological Applications",
+      "details": "June 2025, Vol.32, No.3, e70067",
+      "year": "2025",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Analyzing an Extreme Rainfall Event in Himachal Pradesh, India, to Contribute to Sustainable Development",
+      "venue": "Sustainability",
+      "details": "Feb 2025, Vol.17, No.5, Article 2115",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.3390/su17052115"
+    },
+    {
+      "type": "Journal",
+      "title": "Validation and Diagnostic Study of Cloudburst Events over the Himalayan Region using IMDAA and ERA5",
+      "venue": "Geomatics",
+      "details": "Jan 2025, Vol.16, No.1, Article 2446589",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.1080/19475705.2024.2446589"
+    },
+    {
+      "type": "Book",
+      "title": "On the Analysis of a Very Severe Cyclonic Storm Nilofar Over the Arabian Sea: A Numerical Weather Prediction Model",
+      "venue": "Mathematical Modeling, Applied Analysis and Computational Methods. ICAIM 2023; Springer Nature, Singapore",
+      "details": "May 2025",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.1007/978-981-96-3460-6_10"
+    },
+    {
+      "type": "Book",
+      "title": "Severe Storms in Changing Climate Scenario with a Distinctive Emphasis on South Asia and India",
+      "venue": "Severe Storms; Springer Nature, Singapore",
+      "details": "Jan 2025",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.1007/978-981-97-7075-5_22"
+    },
+    {
+      "type": "Conference",
+      "title": "Diagnostic Study of Thunderstorms Over Uttar Pradesh, India",
+      "venue": "IC3ECSBHI 2025; IEEE, USA",
+      "details": "Jan 2025",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.1109/IC3ECSBHI63591.2025.10990776"
+    },
+    {
+      "type": "Conference",
+      "title": "Evaluating the performance of ERA5 reanalysis datasets in analysing ESCS ‘Mocha’ over the Bay of Bengal",
+      "venue": "IC3ECSBHI 2025; IEEE, USA",
+      "details": "Jan 2025",
+      "year": "2025",
+      "role": "Co-author",
+      "doi": "10.1109/IC3ECSBHI63591.2025.10991231"
+    },
+    {
+      "type": "Conference",
+      "title": "Machine Learning-Based Prediction of Heavy Rainfall Days in the Northern Himalayas: A Case Study of Shimla, Srinagar and Kargil",
+      "venue": "IC3ECSBHI 2025; IEEE, USA",
+      "details": "Jan 2025",
+      "year": "2025",
+      "role": "Co-author"
+    },
+    {
+      "type": "Conference",
+      "title": "Analysis of extreme rainfall trends over 75 locations (District wise) of Uttar Pradesh, India using daily gridded rainfall data (1973-2023)",
+      "venue": "IC3ECSBHI 2025; IEEE, USA",
+      "details": "Jan 2025",
+      "year": "2025",
+      "role": "Sole author",
+      "doi": "10.1109/IC3ECSBHI63591.2025.10990961"
+    },
+    {
+      "type": "Journal",
+      "title": "Performance Assessment of 4D-VAR Microphysics Schemes in Simulating the Track and Intensity of Super Cyclonic Storm 'Amphan'",
+      "venue": "Pure and Applied Geophysics",
+      "details": "Sept 2024, Vol.181 No.11 pp. 3375-3391",
+      "year": "2024",
+      "role": "Co-author",
+      "doi": "10.1007/s00024-024-03573-2"
+    },
+    {
+      "type": "Journal",
+      "title": "Comparison of Characteristics Associated with Super Cyclonic Storm 'Amphan' using Numerical Model WRF-ARW Analysis and ERA5 Reanalysis",
+      "venue": "Journal of the Indian Geophysical Union",
+      "details": "Feb 2024, Vol.28, No.2, pp.99–107",
+      "year": "2024",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Performance of Land Surface Schemes on Simulation of Land Falling Tropical Cyclones over Bay of Bengal using ARW Model",
+      "venue": "Mausam",
+      "details": "Oct 2023, Vol.74 No. 4, pp.1155–1172",
+      "year": "2023",
+      "role": "Co-author",
+      "doi": "10.54302/mausam.v74i4.5861"
+    },
+    {
+      "type": "Journal",
+      "title": "A long-term drought assessment over India using CMIP6 framework: present and future perspectives",
+      "venue": "Mausam",
+      "details": "Oct 2023, Vol.74 No. 4, pp. 963-972",
+      "year": "2023",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Impact of Different Land Use and Land Cover in Simulation of Tropical Cyclones over Bay of Bengal",
+      "venue": "Earth Systems and Environment",
+      "details": "Aug 2023, Vol.7, No.3, pp.661–678",
+      "year": "2023",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "An Integrated Fuzzy MCDM Approach for Manufacturing Process Improvement in MSMEs",
+      "venue": "Annals of Operations Research",
+      "details": "Jan 2023, Vol.322 No. 2, pp.1037–1073",
+      "year": "2023",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Assessment of WRF-3DVAR Data Assimilation on Simulation of Heavy Rainfall Events Associated with Monsoon Depressions over Bay of Bengal",
+      "venue": "Meteorology and Atmospheric Physics",
+      "details": "June 2022, Vol.134 No. 4, pp. 68",
+      "year": "2022",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Mathematical Modelling to Study Locally the Seasonal Variability of Plankton Dynamics and Forage Fish",
+      "venue": "Research Journal of Biotechnology",
+      "details": "Feb 2021, Vol.16 No. 2 pp. 192-205",
+      "year": "2021",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Numerical simulation of heavy rainfall using weather research and forecast (WRF) system",
+      "venue": "SNC 2021; Springer, Singapore",
+      "details": "June 2021",
+      "year": "2021",
+      "role": "Sole author"
+    },
+    {
+      "type": "Book",
+      "title": "Numerical simulation of landfall position and intensity of very severe cyclonic storm ‘Vardah’over Bay of Bengal using ARW model",
+      "venue": "SNC 2021; Springer, Singapore",
+      "details": "June 2021",
+      "year": "2021",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Block Printing Process Performance Evaluation and Improvement Using FMEA and Taguchi Loss Function",
+      "venue": "International Journal of Advanced Operations Management",
+      "details": "Sept 2020, Vol.12 No. 3, pp.237–272",
+      "year": "2020",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Impact of Data Assimilation on Simulation of a Monsoonal Heavy Rainfall Event over India Using ARW Modeling System",
+      "venue": "Computational Science and Its Applications; Chapman & Hall/CRC, USA",
+      "details": "Sep 2020",
+      "year": "2020",
+      "role": "Co-author"
+    },
+    {
+      "type": "Conference",
+      "title": "Simulation of track and intensity of TCs over Bay of Bengal: Sensitivity to micro physics and Cu parameterization schemes",
+      "venue": "AIP Conference Proceedings; AIP Publishing, USA",
+      "details": "Aug 2020",
+      "year": "2020",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Simulation of Intensity and Track of Tropical Cyclones Over the Arabian Sea Using the Weather Research and Forecast (WRF) Modeling System with Different Initial Conditions (ICs).",
+      "venue": "P.K. Srivastava et al.; John Wiley & Sons, USA",
+      "details": "April 2020",
+      "year": "2020",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Simulation of heavy rainfall event along east coast of India using WRF modeling system: impact of 3DVAR data assimilation",
+      "venue": "Modeling Earth Systems and Environment",
+      "details": "Oct 2019, Vol.5 No. 1, pp.245–256",
+      "year": "2019",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "A High-Resolution Mesoscale Model Approach to Reproduce Super Typhoon Maysak (2015)",
+      "venue": "Earth Systems and Environment",
+      "details": "Jan 2019, Vol.3(1), pp.101–112",
+      "year": "2019",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Estimation of Dispersion in Mildly Curved Channel Flow with Absorbing Boundaries Using Multiquadric Radial Basis Function (MQRBF) Method",
+      "venue": "Advances in System Optimization and Control; Springer, Singapore",
+      "details": "June 2018",
+      "year": "2018",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Estimation of Dispersion in an Open Channel from an Elevated Source Using an Upwind Local Meshless Method",
+      "venue": "International Journal of Computational Methods",
+      "details": "Jan 2017, Vol.14 No.2, Article 1750009",
+      "year": "2017",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Numerical dispersion in mildly curved channel using multiquadric radial basis function (MQRBF) method",
+      "venue": "AIP Conference Proceedings; AIP Publishing USA",
+      "details": "Jan 2017",
+      "year": "2017",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Study of the Seasonal Variability of Plankton and Forage Fish in Chilika Lagoon Using NPZF Model: A Case Study.",
+      "venue": "Industrial and Applied Mathematics; Springer, Singapore",
+      "details": "Oct 2017",
+      "year": "2017",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Numerical Dispersion in Small Varying Meandering Channel Using Multiquadric Radial Basis Function (MQRBF) Method",
+      "venue": "Indian Journal of Industrial and Applied Mathematics",
+      "details": "2016 Vol. 7 No. 2, 262-269.",
+      "year": "2016",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Solving Singularly Perturbed Problems Using Multiquadric/Inverse Multiquadric Radial Basis Function Method",
+      "venue": "Indian Journal of Industrial and Applied Mathematics",
+      "details": "June 2016, Vol.7(1), pp.43–57",
+      "year": "2016",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Simulation of Tropical Cyclone ‘Phailin’ using WRF Modeling System, Tropical Cyclone Activity over the North Indian Ocean",
+      "venue": "Tropical Cyclone Activity over the North Indian Ocean; Springer, Singapore",
+      "details": "July 2016",
+      "year": "2016",
+      "role": "Co-author"
+    },
+    {
+      "type": "Book",
+      "title": "Estimation of Longitudinal Diffusivity in Laminar/Turbulent Flow Through Curved Channels with Absorbing Boundaries Using Method of Moments.",
+      "venue": "Mathematical Models, Methods and Applications; Springer, Singapore",
+      "details": "Dec 2015",
+      "year": "2015",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Impact of Parameterization Schemes and 3DVAR Data Assimilation for Simulation of Heavy Rainfall Events Along West Coast of India with WRF Modeling System",
+      "venue": "International Journal of Earth and Atmospheric Science",
+      "details": "July 2014, Vol.1 No. 1, pp.18–34",
+      "year": "2014",
+      "role": "Sole author"
+    },
+    {
+      "type": "Journal",
+      "title": "Analysis of Fourth Order Partial Differential Equations Using Multiquadric Radial Basis Function",
+      "venue": "Mathematical Forum",
+      "details": "2014 Vol.26",
+      "year": "2014",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Multiquadric Radial Basis Function Method for Boundary Value and Free Vibration Problems",
+      "venue": "Indian Journal of Industrial and Applied Mathematics",
+      "details": "June 2013, Vol.4 No. 2, pp.138–141",
+      "year": "2013",
+      "role": "Co-author"
+    },
+    {
+      "type": "Journal",
+      "title": "Method of Moments for Laminar Dispersion in an Oscillatory Flow Through Curved Channels with Absorbing Walls",
+      "venue": "Heat and Mass Transfer",
+      "details": "Feb 2008, Vol.44, No. 11, pp.1323–1336",
+      "year": "2008",
+      "role": "Sole author"
+    },
+    {
+      "type": "Conference",
+      "title": "Method of moments for laminar dispersion in curved channels",
+      "venue": "ICEFM 2005; Allied Publishers, India",
+      "details": "Mar 2005",
+      "year": "2005",
+      "role": "Co-author"
+    },
+    {
+      "type": "Conference",
+      "title": "Longitudinal dispersion in meandering channels",
+      "venue": "ICEFM 2005; Allied Publishers, India",
+      "details": "Mar 2005",
+      "year": "2005",
+      "role": "Co-author"
+    }
+  ]
+}

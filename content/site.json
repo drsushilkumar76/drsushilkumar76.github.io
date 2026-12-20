@@ -1,0 +1,20 @@
+{
+  "contact": {
+    "email": "projectere2023@gmail.com",
+    "address": "MetMaths Lab (M2L)\nDepartment of Applied Mathematics\nSchool of Vocational Studies and Applied Sciences\nGautam Buddha University\nOpp. Yamuna Expressway\nGreater Noida, Gautam Budh Nagar\nUttar Pradesh (U.P.) – 201312\nIndia",
+    "institution": "Gautam Buddha University, School of Vocational Studies and Applied Sciences (SoVSAS)",
+    "links": [
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=-tdtNI8AAAAJ&hl=en"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Sushil-Kumar-132"
+      }
+    ],
+    "phone": "0120-2344350 (office)",
+    "website": "https://www.gbu.ac.in/",
+    "piEmail": "sushil.kumar@gbu.ac.in"
+  }
+}
