@@ -1,0 +1,886 @@
+{
+ "profile": {
+  "name": "Dr. Sushil Kumar",
+  "title": "Principal Investigator",
+  "dept": "Department of Applied Mathematics, School of Vocational Studies and Applied Sciences",
+  "inst": "Gautam Buddha University",
+  "photo": "assets/img/profile-photo-659637a39e.jpg",
+  "group": "MetMaths Lab: M2L",
+  "logo": "assets/img/profile-logo-1a222bbb5a.png",
+  "intro": "Dr. Sushil Kumar is a faculty member in the Department of Applied Mathematics, School of Vocational Studies and Applied Sciences, Gautam Buddha University, where he has been serving since 2010. He currently holds the position of Dean of Student Affairs and has previously served as Head of Department. His research focuses on the numerical analysis of partial differential equations, computational fluid dynamics, numerical weather prediction, data assimilation, and extreme weather events over the Indian region.",
+  "interests": [
+   "Applied Mathematics",
+   "Numerics of Partial Differential Equations",
+   "Computational Fluid Dynamics",
+   "Numerical Weather Prediction",
+   "Data Assimilation",
+   "Extreme weather events"
+  ],
+  "gbuLogo": "assets/img/profile-gbulogo-56f4dfd54b.png",
+  "cv": ""
+ },
+ "academic": {
+  "education": [
+   "Ph.D., Indian Institute of Technology Delhi. Thesis: Method of Moments for Laminar/Turbulent Dispersion in Curved Channel Flows",
+   "M.Sc., Applied Mathematics, Indian Institute of Technology Roorkee",
+   "B.Sc., DBS College, Dehradun"
+  ],
+  "positions": [
+   "Faculty, Department of Applied Mathematics, Gautam Buddha University (since 2010)",
+   "Faculty, Galgotia College of Engineering & Technology (GCET), Greater Noida",
+   "Faculty, Jaypee Institue of Information Technology (JIIT), Noida"
+  ],
+  "awards": [],
+  "memberships": [
+   "Life Member, Indian Society of Industrial and Applied Mathematics (ISIAM)",
+   "Life Member, Indian Academy for Mathematical Modeling and Simulation (IAMMS)",
+   "Life Member, National Academy of Science, India (NASI)",
+   "Life Member, Indian Meteorological Society (IMS); Joint Secretary, Noida Chapter, 2020"
+  ],
+  "responsibilities": [
+   "Dean of Student Affairs, Gautam Buddha University (current)",
+   "Former Head, Department of Applied Mathematics, Gautam Buddha University"
+  ],
+  "training": [
+   "ISRO-sponsored NNRMS Faculty Development Programme on Remote Sensing & GIS Technology and Applications (GIS Technology & Big Data Analytics), Indian Institute of Remote Sensing (IIRS), Dehradun. 18 May – 10 July 2026 (8 weeks)",
+   "Earth Observation for Ocean-Atmospheric Processes and Dynamics, IIRS Dehradun. 8–12 September 2025 (1 week)",
+   "3rd Meeting of Expert Committee, DST-SERB, Gautam Buddha University. 22–23 May 2023 (2 days)",
+   "Regional Capacity Building Programme: Series-3, Gautam Buddha University with National Institute of Disaster Management, Ministry of Home Affairs. 6–10 February 2023 (5 days)",
+   "National Symposium on Mathematics in the light of NEP 2020 & IKS, IGNOU, New Delhi. 27–28 May 2022 (2 days)",
+   "Refresher Course in Disaster Management (UGC-sponsored), University of Jammu. 1–14 February 2021 (2 weeks)",
+   "Gyanotsav-2019, CCS University, Meerut. 5–6 November 2019 (2 days)",
+   "Geometry and Topology, IISER Bhopal. 20–21 January 2018 (2 days)",
+   "Application of Techniques/Tools in Engineering, Gautam Buddha University. 9–14 October 2017 (1 week)",
+   "Advance Workshop on Finite Difference Methods for Differential Equations, South Asian University, New Delhi. 13–17 March 2017 (5 days)",
+   "Appreciation Course in Parliamentary Processes and Procedures, Lok Sabha Secretariat. 2–6 May 2016 (5 days)",
+   "Advanced Workshop on Variational Inequality and Applications (NPDE-TCA), Sharda University, Greater Noida / DST. 24–28 January 2016 (5 days)",
+   "Finite Element Methods in Navier-Stokes Equations, SERC, IISc Bangalore jointly with IIT Kanpur. 8–12 September 2014 (5 days)",
+   "Post Graduate Level Training Programme on Differential Equations: Theory, Computation & Application (NPDE-TCA), IIT Guwahati / DST, NBHM, IIT Bombay. 2–21 June 2014 (3 weeks)",
+   "Application of Computer Application in Mathematical Modelling, Guru Gobind Singh Indraprastha University, Delhi. 16–17 May 2014 (2 days)",
+   "M3: Mathematical Modeling with Mathematica, Guru Gobind Singh Indraprastha University, Delhi. 20 March 2014 (1 day)",
+   "Future Directions for Weather & Climate Research in the Tropics, IIT Delhi. 3–5 December 2012 (3 days)",
+   "Training School on Computational Fluid Dynamics (CFD) with Thrust on Atmospheric Sciences (UGC-CAS), Bangalore University. 26 October – 9 November 2006 (2 weeks)",
+   "Workshop on Modeling in Life and Material Sciences and in Technology, ICTP, Trieste, Italy. 8 March – 2 April 2004 (4 weeks)"
+  ]
+ },
+ "research": [
+  {
+   "icon": "⛈️",
+   "title": "Weather and Climate Extremes",
+   "desc": "High-impact weather and climate extremes such as heatwaves, cloudbursts, heavy monsoon rainfall, and droughts involve complex interactions between atmospheric circulation and land-surface dynamics. Resolving these processes at regional scales provides a framework to assess localized climate risks, support adaptation strategies, and quantify projection uncertainties. Dynamically downscaled simulations and multi-decadal observations are being applied to investigate these extremes across the Indian region."
+  },
+  {
+   "icon": "⚡",
+   "title": "Regional Lightning and Thunderstorm Modelling",
+   "desc": "Deep convective thunderstorms and lightning arise from coupled interactions among boundary layer turbulence, land-surface fluxes, and mixed-phase cloud microphysics. Convection-permitting mesoscale simulations provide a framework to resolve localized storm dynamics, quantify parameterization uncertainties, and support early warning systems. High-resolution regional modelling and satellite lightning climatology are utilized to assess severe convective hazards across the Indian region."
+  },
+  {
+   "icon": "🌧️",
+   "title": "Cloudbursts, Extreme Rainfall & Data Assimilation",
+   "desc": "High-resolution WRF simulations and 3D-Var/4D-Var assimilation fused with multi-satellite and reanalysis data to investigate multiscale convective dynamics, orographic forcing, and early precursors of North-West Himalayan cloudbursts and extreme rainfall events."
+  },
+  {
+   "icon": "🧠",
+   "title": "AI & Mathematical Modelling for Weather Prediction",
+   "desc": "AI and mathematical modelling for weather prediction focuses on developing intelligent computational methods to improve weather forecasting accuracy. It integrates artificial intelligence, mathematical modelling, and time-series analysis to understand atmospheric variability and predict weather patterns. Spatial verification techniques are used to evaluate forecast performance and identify prediction errors. The approach aims to enhance the reliability of weather predictions, particularly for extreme weather events."
+  },
+  {
+   "icon": "∑",
+   "title": "Numerics of Partial Differential Equations & Computational Fluid Dynamics",
+   "desc": "Numerical methods for partial differential equations and their applications in computational fluid dynamics, including unsteady dispersion of a solute through a curved channel with absorbing walls, using the Aris method of moments and multiquadric radial basis functions (MQRBF)."
+  }
+ ],
+ "projects": [
+  {
+   "status": "Current",
+   "title": "Study of extreme rain events and cloud bursts over the north Indian region emphasizing multi-scale interaction, atmospheric circulations, mechanisms, and precursors",
+   "agency": "DST-SERB",
+   "dates": "17 October 2023 – ongoing",
+   "desc": "Grant: Rs. 27,28,260.",
+   "team": "Bhumika Rana, Senior Research Fellow (SRF)",
+   "pi": "Dr. Sushil Kumar",
+   "copi": "Prof. Jagabandhu Panda (National Institute of Technology Rourkela)",
+   "copis": [
+    {
+     "name": "Prof. Jagabandhu Panda",
+     "title": "National Professor",
+     "department": "Earth and Atmospheric Science",
+     "institution": "National Institute of Technology Rourkela, Odisha"
+    }
+   ]
+  },
+  {
+   "status": "Current",
+   "title": "Integrated Diagnostics and Numerical Modeling of Heavy Precipitation Events in India with Focus Western Uttar Pradesh, New Delhi, and Himachal Pradesh: Data Assimilation Technique AI-ML (Monsoon Mission-III)",
+   "agency": "IITM, Ministry of Earth Sciences (MoES), Govt. of India",
+   "dates": "May 2025 – ongoing",
+   "desc": "Grant: Rs. 41,43,000.",
+   "team": "Dr. Arun Kumar, Project Scientist",
+   "pi": "Dr. Sushil Kumar"
+  },
+  {
+   "status": "Current",
+   "title": "Unbraiding the Thunderstorm Activities in Uttar Pradesh and Proximate sub regions: Diagnostics using the Numerical Modelling and Artificial Intelligence (AI) and Machine Learning (ML)",
+   "agency": "Council of Science and Technology, U.P. (CSTUP)",
+   "dates": "28 November 2025 – ongoing",
+   "desc": "Grant: Rs. 12,36,000.",
+   "team": "Neha Kumari, Junior Research Assistant (JRA)",
+   "pi": "Dr. Sushil Kumar",
+   "copi": "Dr. Subrat Kumar Panda (Central University of Rajasthan); Dr. Anurag Singh Baghel (Gautam Buddha University)",
+   "copis": [
+    {
+     "name": "Dr. Subrat Kumar Panda",
+     "title": "Assistant Professor",
+     "department": "Atmospheric Science",
+     "institution": "Central University of Rajasthan",
+     "location": "Bandarsindri, Kishangarh, Ajmer, Rajasthan"
+    },
+    {
+     "name": "Dr. Anurag Singh Baghel",
+     "title": "Assistant Professor",
+     "department": "Computer Science and Engineering",
+     "institution": "Gautam Buddha University",
+     "location": "Greater Noida, Uttar Pradesh"
+    }
+   ]
+  }
+ ],
+ "currentScholars": [
+  {
+   "name": "Neha Kumari",
+   "topic": "Study of Dynamics of Heatwaves over Central-North-Eastern region of India using numerical and statistical models",
+   "program": "Ph.D.",
+   "status": "Ongoing (registered 2024)",
+   "photo": "assets/img/currentscholars-0-121b359d8c.jpg",
+   "area": "Heatwaves",
+   "cosup": "Dr. Vivek Singh, Scientist-E, IITM New Delhi Branch",
+   "notes": [
+    "Junior Research Assistant, CSTUP project: Unbraiding the Thunderstorm Activities in Uttar Pradesh and Proximate sub-regions",
+    "M.Sc. Mathematics (2020–2022), Jamia Millia Islamia, New Delhi; B.Sc. Mathematics (Hons.) (2017–2020), Magadh University, Bodh Gaya",
+    "TROPMET 2026, NCMRWF, Noida (oral): Analysis of heat wave over Uttar Pradesh, India: CMIP6 based assessment",
+    "National Symposium on Climate Change Crossroads, Patna, 2026 (oral): Numerical Simulation and Evolution of Heatwave Events Using WRF Model over Central North Eastern Region of India",
+    "TROPMET 2024, NIT Rourkela (oral): Analysis of the heat wave over the North Indian regions",
+    "IC3ECSBHI 2025 (poster): Heatwaves as a Major Meteorological Hazard: A Focus on the Indian Region",
+    "National Online Workshop on Statistical Data Analysing using R & Python, 24–30 November 2024"
+   ],
+   "pubs": [
+    "N. Kumari, N. Singh, B. Panda, V. Singh, N. Kumar and N. Lohan (2026). Simulation of Heatwave Event using WRF Model across Uttar Pradesh, India. IC3ECSBHI 2026, pp. 1704–1709.",
+    "S. Sikand, A. S. Baghel, S. Kumar, M. A. Ansari and N. Kumari (2026). Climate Analysis of Temperature Over National Capital Region (NCR) Using ERA5 Data. ICISESSC 2026, pp. 32–36.",
+    "N. Kumar, S. Kumar, A. Routray, S. K. Panda, N. Kumari and G. Tiwari (2026). Numerical Simulation of Thunderstorm Events Using WRF–ARW Model Over Uttar Pradesh, India During Pre-Monsoon. IC3ECSBHI 2026, pp. 1710–1715.",
+    "N. Kumar, S. Kumar, B. Panda, A. Routray, N. Kumari and N. Lohan (2025). Diagnostic Study of Thunderstorms Over Uttar Pradesh, India. IC3ECSBHI 2025, pp. 1276–1279."
+   ]
+  },
+  {
+   "name": "Neetak Kumar",
+   "topic": "Diagnostics and Numerical Modelling Studies of Thunderstorm Activities over the Indo-Gangetic Plain",
+   "program": "Ph.D.",
+   "status": "Ongoing (registered 2024)",
+   "photo": "assets/img/currentscholars-1-95b4cde5ac.jpg",
+   "area": "Extreme Weather Events",
+   "cosup": "Dr. Ashish Routray, Scientist-G, NCMRWF, Noida",
+   "notes": [
+    "M.Sc. Mathematics (2020–2022), Jamia Millia Islamia, New Delhi",
+    "Conducted high-resolution WRF-ARW v4.3 numerical simulations and parameterization evaluations for severe thunderstorms",
+    "TROPMET 2026, NCMRWF, Noida: Impact of Sub-Grid Scale Processes on the Dynamics and Thermodynamics of Thunderstorms over Uttar Pradesh, India",
+    "National Conference on Climate Change Crossroads, IMS Patna Chapter, 2026: Climatology of Lightning and its Correlation with Meteorological Indices over Uttar Pradesh, India"
+   ],
+   "pubs": [
+    "N. Kumar, S. Kumar, B. Panda, A. Routray, N. Kumari and N. Lohan (2025). Diagnostic Study of Thunderstorms Over Uttar Pradesh, India. IC3ECSBHI 2025, pp. 1276–1279. https://doi.org/10.1109/IC3ECSBHI63591.2025.10990776",
+    "N. Kumar, S. Kumar, A. Routray, S. K. Panda, N. Kumari and G. Tiwari (2026). Numerical Simulation of Thunderstorm Events Using WRF–ARW Model Over Uttar Pradesh, India During Pre-Monsoon. IC3ECSBHI 2026, pp. 1710–1715. https://doi.org/10.1109/IC3ECSBHI67834.2026.11469024",
+    "N. Kumari, N. Singh, B. Panda, V. Singh, N. Kumar and N. Lohan (2026). Simulation of Heatwave Event using WRF Model across Uttar Pradesh, India. IC3ECSBHI 2026, pp. 1704–1709. https://doi.org/10.1109/IC3ECSBHI67834.2026.11468976"
+   ]
+  },
+  {
+   "name": "Bhumika Rana",
+   "topic": "Numerical Simulation of Extreme Rainfall and Cloudburst Events over the North India Region with Data Assimilation Techniques",
+   "program": "Ph.D.",
+   "status": "Ongoing (registered 2024)",
+   "photo": "assets/img/currentscholars-2-93988d2e79.jpg",
+   "email": "248dam002@gbu.ac.in",
+   "education": "M.Sc. Mathematics, Chaudhary Charan Singh University Campus, Meerut; B.Sc. Mathematics (Hons.), University of Delhi",
+   "area": "Precursors, mechanisms and atmospheric circulations related to Extreme Rainfall Events (EREs) over the north Indian region",
+   "cosup": "Dr. Charu Singh, Scientist-SF, Indian Institute of Remote Sensing (IIRS), Dehradun",
+   "project": "Senior Research Fellow (SRF), DST-SERB SURE project “Study of extreme rain events and Cloudbursts over the North Indian Region emphasizing multi-scale interaction, circulations, mechanisms and Precursors” (PI: Dr. Sushil Kumar; Co-PI: Dr. Subrat Kumar Panda)",
+   "collab": "Dr. Charu Singh, IIRS, Dehradun; Prof. Jagabandhu Panda, National Institute of Technology, Odisha",
+   "skills": "ArcGIS, QGIS, Python, HPC; IMD gridded rainfall, ERA5, INSAT-3DS and Meteosat Second Generation (MSG) data",
+   "notes": [
+    "Poster with lightning oral presentation at TROPMET 2026: “Satellite-based study of Cloudburst Events (CBEs) during 2026 over the North-West Himalayan region” (Abstract ID: TMT26-271A91)",
+    "Training course on Applications of Remote Sensing and GIS, SRTD, Space Applications Centre, ISRO, Ahmedabad (30 September – 4 October 2024)",
+    "Training under Prof. Jagabandhu Panda, Department of Earth and Atmospheric Sciences, NIT Rourkela (4–22 February 2025)",
+    "Special course on Earth Observation for Ocean-Atmospheric Processes and Dynamics, IIRS Dehradun (8–12 September 2025)",
+    "Online course on Numerical Weather Prediction: Hands on WRF Modelling, Centre for Sustainable Environment and Education (27 September – 27 October 2025)",
+    "ISRO-sponsored NNRMS Faculty Development Programme, Remote Sensing & GIS Technology and Applications (GIS Technology and Big Data Analytics), IIRS Dehradun (18 May – 10 July 2026)",
+    "FDP on Mathematical and Statistical Techniques for Contemporary Research, AIU-GBU AADC (6–10 April 2026)",
+    "FDP on Applied Mathematics in Interdisciplinary Research: Theory and Computation, AIU-GBU AADC (8–12 April 2025)",
+    "Workshop on Emerging Areas in Differential Equations and Real-World Applications",
+    "4th short-term training programme on application of Techniques/Tools in Engineering",
+    "GATE (Mathematics), 2021",
+    "INSPIRE Scholarship, DST, Government of India, for five years (2014–2019)"
+   ],
+   "pubs": [
+    "Singh, H., Rana, B., Kumar, S., Baghel, A. S., Panda, J., & Singh, N. Machine Learning-based prediction of heavy rainfall days in the northern Himalayas: A case study of Shimla, Srinagar and Kargil. IEEE Conference paper."
+   ],
+   "links": [
+    {
+     "label": "ORCID iD",
+     "url": "https://orcid.org/0009-0003-4063-8930"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/bhumika-rana-9728b5269/"
+    }
+   ]
+  },
+  {
+   "name": "Anjali Panwar",
+   "program": "Ph.D.",
+   "status": "Ongoing (registered 2023)",
+   "photo": "assets/img/currentscholars-3-ea9f27add9.jpg",
+   "topic": "Development of Oscillatory Differential Equations based Central Pattern Generators for Locomotion Control of Robotic Systems",
+   "area": "Robotics",
+   "cosup": "Dr. Mangal Das",
+   "notes": [
+    "Kinematic Analysis and Trajectory Planning for Quadruped Stanford Pupper Robot. 7th International Conference on Frontiers in Industrial and Applied Mathematics, 13–14 November 2024",
+    "Mutually Inhibiting Neural Networks with Second Order Neuronal Activities. IEEE IC3ECSBHI-2025, 16–18 January 2025"
+   ]
+  },
+  {
+   "name": "Vijeta",
+   "program": "Ph.D.",
+   "status": "Ongoing (registered 2024)",
+   "photo": "assets/img/currentscholars-4-6915e26408.jpg",
+   "topic": "Development and Evaluation of Spatio-Temporal Learning Methods for Weather Prediction",
+   "area": "Time-series Analysis, Spatio-Temporal Modelling, and AI/ML for Weather Prediction",
+   "cosup": "Dr. Kondapalli Niranjan Kumar, Scientist-E, NCMRWF, Noida",
+   "notes": [
+    "Junior Research Fellow, Monsoon Research Fellowship Programme (MRFP), NCMRWF, Noida",
+    "Poster with lightning oral presentation, TROPMET 2026: Advanced Verification of AI- and Physics-Based Rainfall Forecasts over India",
+    "Conventional and contemporary methods of rainfall estimations: Application of Mathematical modelling over the North Indian region. International Conference on Environment and Society, JNU, New Delhi, 30 January 2024",
+    "Pre-Ph.D. coursework at IITM Pune (September 2025 – January 2026)",
+    "GATE Mathematics 2025; Merit Scholarship for M.Sc. (2022–2023)"
+   ]
+  },
+  {
+   "name": "Meena Rautela",
+   "topic": "Analysis of Extreme Precipitation Events and Their Associated Synoptic and Thermodynamic Conditions over the Himalayan Region (tentative title)",
+   "program": "Ph.D.",
+   "status": "Ongoing (registered July 2025)",
+   "photo": "assets/img/currentscholars-5-073479cedc.jpg",
+   "area": "Machine Learning, Linear Algebra, Ordinary Differential Equations (ODEs), Partial Differential Equations (PDEs), Extreme Weather Events, Extreme Precipitation, Cloudburst, Climate Shift",
+   "education": "M.Sc., M.B.G.P.G. College, Haldwani, Kumaun University, Nainital, Uttarakhand (2021); B.Sc., D.S.B. Campus, Kumaun University, Nainital, Uttarakhand (2019)",
+   "email": "meenarautela1206@gmail.com, 258dam003@gbu.ac.in",
+   "notes": [
+    "Faculty Development Programme (FDP) on “Mathematical and Statistical Techniques for Contemporary Research”, 6–11 April 2026, Gautam Buddha University, Greater Noida, UP",
+    "Research poster with a 2-minute lightning talk at TROPMET 2026, National Centre for Medium Range Weather Forecasting (NCMRWF), Noida, 19–21 November 2026: “ENSO–IOD Driven Variability of the Somali Jet: An EOF/PCA Analysis Using ERA5 Reanalysis during 1982–2025” (Abstract ID: TMT26-67E6A9)"
+   ],
+   "links": [
+    {
+     "label": "ORCID",
+     "url": "https://orcid.org/0009-0006-5054-880X"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/meena-rautela-94385a320"
+    }
+   ]
+  }
+ ],
+ "formerScholars": [
+  {
+   "name": "Bhanumati Panda",
+   "topic": "Dispersion in Curved Channel Flows using Multiquadric Radial Basis Function Method",
+   "program": "Ph.D.",
+   "photo": "assets/img/formerscholars-0-6dfe3a5664.jpg",
+   "year": "2018",
+   "area": "Applied Mathematics",
+   "cosup": "Dr. R.K. Mishra",
+   "now": "Professor, ABES Engineering College",
+   "notes": [
+    "Ph.D. registered in 2011 and completed in 2018",
+    "IC3ECSBHI 2026, Gautam Buddha University (12–14 February 2026): Simulation of heatwave event using WRF model across Uttar Pradesh, India",
+    "IC3ECSBHI 2025, Gautam Buddha University (16–18 January 2025): Diagnostic Study of Thunderstorms Over Uttar Pradesh, India",
+    "10th Global Leadership Research Conference, Amity Business School, Noida (19–21 March 2025): Using Neutrosophic Hesitant Fermatean Fuzzy Set to solve Multi-Decision Making Problem",
+    "SNC 2021, Gautam Buddha University (5–6 February 2021): Numerical Simulation of Heavy Rainfall using Weather Research and Forecast (WRF) System"
+   ],
+   "pubs": [
+    "N. Kumari, N. Singh, B. Panda, V. Singh, N. Kumar and N. Lohan (2026). Simulation of Heatwave Event using WRF Model across Uttar Pradesh, India. IC3ECSBHI 2026, pp. 1704–1709. https://doi.org/10.1109/IC3ECSBHI67834.2026.11468976",
+    "N. Kumar, S. Kumar, B. Panda, A. Routray, N. Kumari and N. Lohan (2025). Diagnostic Study of Thunderstorms Over Uttar Pradesh, India. IC3ECSBHI 2025, pp. 1276–1279. https://doi.org/10.1109/IC3ECSBHI63591.2025.10990776",
+    "S. Kumar, B. Panda and P.V.S. Raju (2021). Numerical Simulation of Heavy Rainfall using Weather Research and Forecast (WRF) System. Algorithm for Intelligent Systems, Springer, pp. 127–136.",
+    "B. Panda, A. Dube and S. Kumar (2021). Mathematical Modelling to Study Locally the Seasonal Variability of Plankton Dynamics and Forage Fish in Shallow Lagoon: Chilika, a case study. Research Journal of Biotechnology, 16(2), 192–205.",
+    "B. Panda and S. Kumar (2019). Numerical estimation of dispersion in mildly curved channel flow with absorbing boundaries using Multiquadric radial basis function (MQRBF) method. Advances in System Optimization and Control, Springer, pp. 239–245.",
+    "S. Kumar, A. Routray, P.V.S. Raju and B. Panda (2018). Intensity Estimation Associated with Tropical Cyclone ‘Megh’ by the Spatial Distribution of Wind Shear and CAPE. International Journal of Earth and Atmospheric Science, 5, 94–100.",
+    "B. Panda, R. Kumari, S. Kumar and R.K. Mishra (2017). Numerical Dispersion in Mildly Curved Channel using Multiquadric Radial Basis Function Method. AIP Conference Proceedings, 1802(1).",
+    "B. Panda, A. Dube and S. Kumar (2017). Study the Seasonal Variability of Plankton and Forage Fish Using NPZF Model. Industrial Mathematics and Complex Systems, Springer, pp. 295–304.",
+    "B. Panda, S. Kumar and R.K. Mishra (2016). Solving Singularly Perturbed Problems Using Multi-quadric/Inverse Multi-quadric Radial Basis Function Method. Indian Journal of Industrial and Applied Mathematics, 7(1), 43–57.",
+    "B. Panda, S. Kumar and R.K. Mishra (2016). Numerical Dispersion in Small Varying Meandering Channel Using Multiquadric Radial Basis Function (MQRBF) Method. Indian Journal of Industrial and Applied Mathematics, 7(2), 262–269."
+   ]
+  },
+  {
+   "name": "Reena Nupur",
+   "topic": "Performance evaluation and continual improvement of quality in apparel industry using six sigma and process capability analysis approach: an empirical study",
+   "program": "Ph.D.",
+   "year": "2021",
+   "area": "Six Sigma and process capability analysis",
+   "cosup": "Prof. P.C. Jha, Department of Operational Research, University of Delhi",
+   "now": "Assistant Professor, SVKM’s NMIMS Anil Surendra Modi School of Commerce, Mumbai",
+   "notes": [
+    "M.A. Statistics (2006) and B.A. (Hons.) Statistics (2004), Banaras Hindu University",
+    "UGC NET (June 2012)",
+    "Six Sigma Green Belt, Indian Statistical Institute, Delhi (23 April 2019)"
+   ],
+   "pubs": [
+    "Nupur, R., Kaul, A., Sharma, P., Kumar, S., Barrueta, M., & Jha, P. C. (2020). Block printing process performance evaluation and improvement using FMEA and Taguchi loss function for selecting print paste suppliers in apparel industry. International Journal of Advanced Operations Management, 12(3), 237–272.",
+    "Nupur, R., Gandhi, K., Solanki, A., & Jha, P. C. (2018). Six Sigma implementation in cutting process of apparel industry. In Quality, IT and Business Operations (pp. 279–295). Springer, Singapore. https://doi.org/10.1007/978-981-10-5577-5_22",
+    "Nupur, R., Gandhi, K., Solanki, A., & Jha, P. C. (2016). Process Capability and Six Sigma Implementation in Printing Process of Apparel Industry. In Analytics in Operations/Supply Chain Management, I K International, New Delhi, chapter 37, pp. 519–536."
+   ]
+  },
+  {
+   "name": "Pushpendra Johari",
+   "topic": "Impact of Land Use Land Cover (LULC) on numerical simulation of Landfalling Tropical Cyclones",
+   "program": "Ph.D.",
+   "year": "2023",
+   "photo": "assets/img/formerscholars-2-dd5c986a64.jpg",
+   "email": "ppjohari@gmail.com",
+   "area": "Cyclone Modelling",
+   "cosup": "Dr. Ashish Routray",
+   "now": "RMSI Private Limited, Noida, Uttar Pradesh",
+   "notes": [
+    "Ph.D. registration year: 2013",
+    "Paper at India Water Week Conference (2016): “Understanding Urban Flood Risk in India”",
+    "Invited talk at India Insurance Rendezvous conference (2015): “Managing Nat Cat Risk in India – Is it time to take flood and cyclone more seriously?”",
+    "Paper at TROPMET-2015: “Numerical Simulation of Cyclonic Storms Nanauk and Nilofar over Arabian Sea Using a Mesoscale WRF (ARW) Model”",
+    "Paper at Third WMO/WWRP Monsoon Heavy Rainfall Conference (2015): “Numerical simulation of cyclone induced rainfall over Arabian Sea from storms Nanauk and Nilofar using a mesoscale WRF (ARW) Model”",
+    "Invited talk at FAIR-NIA International Seminar on The Changing Global Reinsurance Landscape (2015): “Advanced Analytics for Risk Modeling and Pricing”"
+   ],
+   "pubs": [
+    "Johari, P., Kumar, S., Pattanayak, S., Sahu, D. K., & Routray, A. (2023). Performance of Land Surface Schemes on Simulation of Land falling Tropical Cyclones over Bay of Bengal using ARW model. Mausam, 74, 1155–1172. (Impact Factor 1.05)",
+    "Johari, P., Kumar, S., Pattanayak, S., Routray, A., & Raju, P. V. S. (2023). Impact of different Land Use and Land Cover (LULC) in simulation of tropical cyclones over Bay of Bengal. Earth Systems and Environment. (Impact Factor 7.2) https://doi.org/10.1007/s41748-023-00350-4",
+    "Johari, P., Kumar, S., & Routray, A. (2020). Simulation of track and intensity of TCs over Bay of Bengal: Sensitivity to micro physics and Cu parameterization schemes. AIP Conference Proceedings, 2253, 020017. https://doi.org/10.1063/5.0022786",
+    "Johari, P., Kumar, S., Routray, A., & Jain, I. (2020). Numerical Simulation of Landfall Position and Intensity of Very Severe Cyclonic Storm ‘Vardah’ over Bay of Bengal Using ARW Model. Proceedings of International Conference on Scientific and Natural Computing (best paper presentation). https://link.springer.com/chapter/10.1007/978-981-16-1528-3_13",
+    "Gupta, S., Jain, I., Johari, P., & Lal, M. (2018). Impact of Climate Change on Tropical Cyclones Frequency and Intensity. Proceedings of International Conference on Remote Sensing for Disaster Management: Issues and Challenges in Disaster Management, p. 359. Springer.",
+    "Jain, I., Johari, P., & Rajpoot, A. S. (2019). Real-time Cyclone Event Impact Forecasting and Risk Assessment Through Web-based Application for Indian Coast. Proceedings of National Conference on Flood Early Warning for Disaster Risk Reduction, 30–31 May 2019, Hyderabad."
+   ]
+  },
+  {
+   "name": "Shilpi Kalra",
+   "topic": "Numerical Simulation of Heavy Rainfall Events Over Indian Region during South-west Monsoon Season using WRF modelling system",
+   "program": "Ph.D.",
+   "year": "2024",
+   "photo": "assets/img/formerscholars-3-fc4a7c3e31.jpg",
+   "area": "Numerical weather prediction",
+   "cosup": "Dr. Ashish Routray",
+   "notes": [
+    "Ph.D. registration year: 2017",
+    "4 conference presentations"
+   ],
+   "email": "drshilpikalra@gmail.com",
+   "pubs": [
+    "Kalra, S., Kumar, S., Mahala, B. K., & Routray, A. (2022). Assessment of WRF-3DVAR data assimilation on simulation of heavy rainfall events associated with monsoon depressions over Bay of Bengal. Meteorology and Atmospheric Physics, 134, 68. (SCI indexed) https://doi.org/10.1007/s00703-022-00892-8",
+    "Kalra, S., Kumar, S., & Routray, A. (2019). Simulation of heavy rainfall event along east coast of India using WRF modeling system: impact of 3DVAR data assimilation. Modeling Earth Systems and Environment, 5, 245–256. (Scopus, ESCI) https://doi.org/10.1007/s40808-018-0531-0",
+    "Kalra, S., Kumar, S., & Routray, A. (2020). Impact of Data Assimilation on Simulation of a Monsoonal Heavy Rainfall Event over India Using ARW Modeling System. Computational Science and Its Applications, Taylor & Francis, 381–390. https://doi.org/10.1201/9780429288739-26",
+    "Kumar, S., Routray, A., Chawla, P., & Kalra, S. (2020). Simulation of Intensity and Track of Tropical Cyclones over the Arabian Sea Using the Weather Research and Forecast (WRF) Modeling System with Different Initial Conditions (ICs). Techniques for Disaster Risk Management and Mitigation, John Wiley & Sons, 77–84. https://doi.org/10.1002/9781119359203.ch6"
+   ]
+  },
+  {
+   "name": "Nitin Lohan",
+   "topic": "Diagnostic and Numerical Modeling Study of Heavy Precipitation Events over Indian Region",
+   "program": "Ph.D.",
+   "year": "2026",
+   "photo": "assets/img/formerscholars-4-b3130070fa.jpg",
+   "now": "ANRF National Post-Doctoral Fellow, Department of Earth and Atmospheric Sciences, NIT Rourkela (since October 2026)",
+   "area": "Heavy rainfall and cloudbursts over India and the Himalaya; WRF modelling and WRFDA (3DVAR) data assimilation",
+   "notes": [
+    "Ph.D. duration: July 2020 – January 2026 (thesis defended on 31 January 2026)",
+    "Earlier: Assistant Professor (Mathematics), G.L. Bajaj Institute of Technology and Management, Greater Noida (July 2025 – September 2026)",
+    "M.Sc. Mathematics, Panjab University, Chandigarh; B.Sc., Government PG College Jind, Kurukshetra University",
+    "CSIR-UGC NET (Mathematical Sciences) 2019 and 2022; GATE (Mathematics) 2022",
+    "Oral, TROPMET 2023, Jaipur: Role of Monsoon Low Pressure Systems in Extreme Rainfall Events over the Indian Subcontinent",
+    "Oral, ICAIM 2023, Sharda University: On the Analysis of a Very Severe Cyclonic Storm Nilofar over the Arabian Sea",
+    "Poster, TROPMET 2022, IISER Bhopal: Diagnostic Study of Cloudburst Events over the Himalayan Region using Reanalysis Datasets"
+   ],
+   "pubs": [
+    "Lohan, N., Goel, P., Kumar, S., Giri, R. K., Ben Hasher, F. F., Kaskaoutis, D. G., & Zhran, M. (2026). How spectral bias in machine-learning forecast emulators propagates through the data-assimilation cycle. Entropy, 28(11), 1276. https://doi.org/10.3390/e28111276",
+    "Lohan, N., Kumar, S., Ben Hasher, F. F., & Zhran, M. (2026). Reorganization of the spatial dependence structure of Indian summer monsoon rainfall extremes, 1951–2025. Atmosphere, 17(9), 892. https://doi.org/10.3390/atmos17090892",
+    "Lohan, N., Pattanaik, D. R., Kumar, S., & Giri, R. K. (2025). Diagnostic study of monsoon-linked rainfall events: Unraveling the role of monsoon low pressure systems across the Indian subcontinent. Earth Systems and Environment, 9(4), 3651–3664. https://doi.org/10.1007/s41748-025-00706-y",
+    "Lohan, N., Routray, A., Kumar, R., Mahala, B. K., & Kumar, S. (2025). Validation and diagnostic study of cloudburst events over the Himalayan region using IMDAA and ERA5. Geomatics, Natural Hazards and Risk, 16(1), 2446589. https://doi.org/10.1080/19475705.2024.2446589",
+    "Lohan, N., Kumar, S., Singh, V., Gupta, R. P., & Tiwari, G. (2025). Analyzing an extreme rainfall event in Himachal Pradesh, India, to contribute to sustainable development. Sustainability, 17(5), 2115. https://doi.org/10.3390/su17052115",
+    "Kumar, A., Kumar, S., Kumar, N., Lohan, N., & Nupur, R. (2025). Estimating the influence of cumulus parametrization schemes in simulation of super cyclonic storm ‘Amphan’ over the Bay of Bengal using WRF-ARW model. Indian Journal of Pure & Applied Physics, 63(10). https://doi.org/10.56042/ijpap.v63i10.11386",
+    "Kumar, A., Kumar, S., Kumar, N., Lohan, N., & Bhatla, R. (2024). Comparison of characteristics associated with super cyclonic storm ‘Amphan’ using numerical model WRF-ARW analysis and ERA5 reanalysis. Journal of the Indian Geophysical Union, 28(2), 99–107.",
+    "Lohan, N., Kumar, S., Mishra, P., Kumar, S., & Giri, R. K. (2023). A study of the long-term trend of methane emission over the Indian region during 1970–2020. Vayu Mandal, 49(2), 26–33.",
+    "Kumari, N., Singh, N., Panda, B., Singh, V., Kumar, N., & Lohan, N. (2026). Simulation of heatwave event using WRF model across Uttar Pradesh, India. IC3ECSBHI 2026. IEEE. https://doi.org/10.1109/IC3ECSBHI67834.2026.11468976",
+    "Panda, J., Paul, D., Sarkar, A., Mukherjee, A., Bhasi, I., Tom, G., Lohan, N., & Kumar, S. (2025). Severe storms in changing climate scenario with a distinctive emphasis on South Asia and India. In Severe Storms (pp. 563–606). Springer Nature Singapore. https://doi.org/10.1007/978-981-97-7075-5_22",
+    "Kumar, N., Kumar, S., Panda, B., Routray, A., Kumari, N., & Lohan, N. (2025). Diagnostic study of thunderstorms over Uttar Pradesh, India. IC3ECSBHI 2025, pp. 1276–1279. https://doi.org/10.1109/IC3ECSBHI63591.2025.10990776",
+    "Lohan, N., Tiwari, G., Kumar, S., & Routray, A. (2023). On the analysis of a very severe cyclonic storm Nilofar over the Arabian Sea: A numerical weather prediction model study. ICAIM 2023, pp. 157–169. Springer Nature Singapore. https://doi.org/10.1007/978-981-96-3460-6_10"
+   ],
+   "links": [
+    {
+     "label": "Portfolio",
+     "url": "https://lohannitin.github.io"
+    },
+    {
+     "label": "Google Scholar",
+     "url": "https://scholar.google.com/citations?user=yQdDY5QAAAAJ&hl=en"
+    },
+    {
+     "label": "ORCID",
+     "url": "https://orcid.org/0000-0003-4967-3313"
+    },
+    {
+     "label": "ResearchGate",
+     "url": "https://www.researchgate.net/profile/Nitin-Lohan"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/nitinlohan"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Lohannitin"
+    }
+   ]
+  }
+ ],
+ "dissertations": [
+  {
+   "name": "Gaurav Tiwari",
+   "title": "Simulation of Tropical Cyclone “PHAILIN” using mathematical modeling system: WRF",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Neha Shukla",
+   "title": "Finite Element formulation for BVPs: Applications of FEM model",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Renu Kumari",
+   "title": "Numerical Simulation of convection-diffusion equation using MQRBF",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Om Prakash Prajapati",
+   "title": "Numerical Simulation of Heavy Rainfall using Weather Research and Forecast (WRF) System",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Ankita Maurya",
+   "title": "Numerical Simulation of Tropical Cyclone “MORA” using WRF(ARW) Model",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Harsh Saxena",
+   "title": "Conservation Law: Entropy in traffic flow modeling",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Vishal Mittal",
+   "title": "A study on scalar conservation law: Shocks arising in traffic flow modeling",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Vijeta",
+   "title": "A study on data assimilation: Application in heavy rainfall",
+   "program": "M.Sc."
+  },
+  {
+   "name": "Anand Babu",
+   "title": "Climate Analysis of Temperatures over Uttar Pradesh and Its Five Cities Using ERA-Interim Data",
+   "program": "M.Tech."
+  },
+  {
+   "name": "Hemant Singh",
+   "title": "Study on Mathematical Modeling of Plankton Dynamics in Chilika Lagoon",
+   "program": "M.Tech."
+  },
+  {
+   "name": "Prabhjot Singh Chawla",
+   "title": "Numerical Simulation of Tropical Cyclone “MEGH and CHAPALA” Using ARW-WRF Model",
+   "program": "M.Tech."
+  },
+  {
+   "name": "Saurabh Yadav",
+   "title": "Analysis of Impact of HUDHUD cyclone on buildings (Multistory Buildings)",
+   "program": "M.Tech."
+  },
+  {
+   "name": "Amar Pratap Bhaskar",
+   "title": "Analysis of Rainfall over 75 locations (District wise) of Uttar Pradesh, India Using Daily Gridded Rainfall Data (1973-2023)",
+   "program": "M.Tech."
+  },
+  {
+   "name": "Harshita Singh",
+   "title": "Machine Learning-Based Prediction of Heavy Rainfall Days in the Northern Himalayas: A Case Study of Shimla, Srinagar and Kargil",
+   "program": "M.Tech."
+  }
+ ],
+ "phdTheses": [
+  {
+   "name": "Bhanumati Panda",
+   "title": "Dispersion in Curved Channel Flows using Multiquadric Radial Basis Function Method",
+   "year": "2018"
+  },
+  {
+   "name": "Reena Nupur",
+   "title": "Performance evaluation and continual improvement of quality in apparel industry using six sigma and process capability analysis approach: an empirical study",
+   "year": "2021"
+  },
+  {
+   "name": "Pushpendra Johari",
+   "title": "Impact of Land Use Land Cover (LULC) on numerical simulation of Landfalling Tropical Cyclones",
+   "year": "2023"
+  },
+  {
+   "name": "Shilpi Kalra",
+   "title": "Numerical Simulation of Heavy Rainfall Events Over Indian Region during South-west Monsoon Season using WRF modelling system",
+   "year": "2024"
+  },
+  {
+   "name": "Nitin Lohan",
+   "title": "Diagnostic and Numerical Modeling Study of Heavy Precipitation Events over Indian Region",
+   "year": "2026 (defended 31 January 2026)"
+  }
+ ],
+ "slides": [],
+ "vacancies": [],
+ "theme": {},
+ "resources": [],
+ "updated": "2026-12-13T16:43:36Z",
+ "staff": [
+  {
+   "name": "Dr. Arun Kumar",
+   "role": "Project Scientist",
+   "project": "Integrated Diagnostic and Numerical Modelling of Heavy Precipitation Events in India with Focus on Western Uttar Pradesh, New Delhi, and Himachal Pradesh: Data Assimilation Techniques / AI-ML (Monsoon Mission-III)",
+   "agency": "IITM, Pune, Monsoon Mission-III (Mission Mausam), Ministry of Earth Sciences, Govt. of India",
+   "pi": "Dr. Sushil Kumar",
+   "area": "Differential Geometry, Numerical Weather Prediction Modelling and Simulation, Extreme Weather Events Data Analysis",
+   "collab": "Dr. Kondapalli Niranjan Kumar, Scientist-E, NCMRWF, Noida, Ministry of Earth Sciences (MoES), Govt. of India",
+   "education": [
+    "Ph.D., Department of Mathematics, CCS University, Meerut. Thesis: A Study on Cumulus Parameterization in WRF-ARW Model for Simulations of Tropical Cyclones over Bay of Bengal and Impact of Observational Data Sets",
+    "MS in Mathematical Sciences, IISER Mohali. Dissertation: Ratner’s Theorem on Unipotent Flow",
+    "B.Sc. (Hons.) in Mathematics and Computing, Institute of Mathematics and Applications (IMA), Bhubaneswar",
+    "CSIR/UGC NET 2016 (AIR 14), Mathematical Sciences"
+   ],
+   "experience": [
+    "Project Scientist, Department of Applied Mathematics, Gautam Buddha University: June 2025 – present",
+    "Assistant Professor (contract), Department of Applied Mathematics, Gautam Buddha University: August 2017 – June 2025",
+    "Guest Faculty, Department of Mathematics, Maitreyi College, University of Delhi: August 2017 – April 2018",
+    "Teaching Associate, Department of Mathematics, Shiv Nadar University: August 2016 – July 2017"
+   ],
+   "pubs": [
+    "Kumar et al. (2026). Reanalysis dataset-driven assessment of super cyclonic storm Fani and extremely severe cyclonic storm Amphan over the Bay of Bengal, India. Journal of the Indian Geophysical Union, 30(5), 392–402.",
+    "Kumar et al. (2025). Estimating the influence of cumulus parametrization schemes in simulation of super cyclonic storm ‘Amphan’ over the Bay of Bengal using WRF-ARW model. Indian Journal of Pure & Applied Physics, 63(10), 882–891. https://doi.org/10.56042/ijpap.v63i10.11386",
+    "Kumar et al. (2024). Performance assessment of 4D-VAR microphysics scheme in simulating the track and intensity of super cyclonic storm “Amphan”. Pure and Applied Geophysics, 181, 3375–3391. https://doi.org/10.1007/s00024-024-03573-2",
+    "Kumar et al. (2024). Comparison of characteristics associated with super cyclonic storm ‘Amphan’ using numerical model WRF-ARW analysis and ERA5 reanalysis. Journal of the Indian Geophysical Union, 28(2), 99–107.",
+    "Kumar et al. (2025). Evaluating the performance of ERA5 reanalysis datasets in analysing ESCS ‘Mocha’ over the Bay of Bengal. IC3ECSBHI, 626–630. https://doi.org/10.1109/IC3ECSBHI63591.2025.10991231",
+    "Kumar et al. (2025). Analysis of extreme rainfall trends over 75 locations (district wise) of Uttar Pradesh, India using daily gridded rainfall data (1973–2023). IC3ECSBHI, 1002–1006. https://doi.org/10.1109/IC3ECSBHI63591.2025.10990961"
+   ],
+   "talks": [
+    "TROPMET 2026: Diagnostic Study of Heavy Rainfall Events characteristics over Part of North India Using GPM-IMERGV7 datasets (19–21 November 2026)",
+    "NCSTIR 2026: Cumulus Parametrization in WRF-ARW Simulations for Bay of Bengal Cyclones (24–25 February 2026)",
+    "IEEE IC3ECSBHI, 16 January 2025: Evaluating the Performance of Reanalysis and Satellite Data in Analysing ESCS ‘Mocha’ over the Bay of Bengal (best paper presentation award)",
+    "TROPMET, 22–24 November 2023: Impact of Cumulus Parametrization Schemes in Simulation of SuCS ‘Amphan’ over the Bay of Bengal using WRF-ARW model",
+    "SIAM international conference, March 2023: Analysis of the Characteristics Associated with Tropical Cyclone ‘Amphan’ over Bay of Bengal Using Re-Analysis Datasets",
+    "FIAM international conference, December 2021: Numerical Simulation of Very Severe Cyclonic Storm ‘Amphan’ over Bay of Bengal using WRF-ARW Model"
+   ],
+   "photo": "assets/img/staff-0-940dddcf39.jpg"
+  }
+ ],
+ "announcement": {
+  "tag": "",
+  "text": "",
+  "url": ""
+ },
+ "meeting": {
+  "title": "Group meeting",
+  "when": "Every Saturday, 11:00 am",
+  "text": "The M2L group meeting is held every Saturday at 11:00 am."
+ },
+ "scholar": {
+  "url": "https://scholar.google.com/citations?user=-tdtNI8AAAAJ&hl=en",
+  "cites": "1,826",
+  "h": "18",
+  "i10": "59"
+ },
+ "facilities": [
+  {
+   "title": "Arambhi: High-Performance Computing Facility",
+   "desc": "The lab is equipped with Arambhi, powered by an HPE ProLiant DL380 Gen10 Plus (12ff) server, to support advanced computational research, data processing, and academic activities."
+  }
+ ],
+ "hero": {
+  "eyebrow": "MetMaths Lab (M2L) · Gautam Buddha University",
+  "headline": "Understanding *weather and climate extremes* over the Indian region",
+  "text": "We use numerical weather prediction, data assimilation, artificial intelligence and mathematical modelling to study heavy rainfall, cloudbursts, thunderstorms and heatwaves, and to improve the accuracy of weather forecasts."
+ },
+ "researchIntro": "Numerical modelling and data-driven methods, combined to understand and predict weather and climate extremes over the Indian region.",
+ "teaching": [
+  {
+   "term": "2025-2026 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (MSc-II) (4-1-0)",
+    "Introduction to Linear Algebra/ Mathematics to Linear Algebra BHM-210/ ED-270 (BSc(h)/BSc + B Ed) (3-1-0)",
+    "Sampling Theory and Statistical Inference (MA027) (MSc - IV) (4-1-0)"
+   ]
+  },
+  {
+   "term": "2025-2026 Odd Semester",
+   "courses": [
+    "Linear Algebra (MA401) (MSc – I) (4-1-0)",
+    "Mathematics-I (MA101). (BTech (EE/ME/CE/URA/UMC/ECE)) (3-1-0)",
+    "Probability Theory (BHM-211) (B.Sc-II+ B.Sc+B.Ed-II)",
+    "Dynamics of Weather and Climate with Data Science (MA-635) (Ph. D)"
+   ]
+  },
+  {
+   "term": "2024-2025 Even Semester",
+   "courses": [
+    "Engineering Mathematics-II, (MA-102)(B.Tech.+M.Tech/MBA (EE/ME/CE/URA/UEC))",
+    "Ordinary Differential Equations (BHM-110/ED-156) (B.Sc-II/B.Sc+B.Ed-II)",
+    "Partial Differential Equations (MA-408) (M.Sc.-II)",
+    "Dynamic Data Assimilation (MA-631) (Ph.D)"
+   ]
+  },
+  {
+   "term": "2024-2025 Odd Semester",
+   "courses": [
+    "Mathematics-I (MA-103) (B.Tech.+M.Tech/MBA-I)",
+    "Linear Algebra, (BHM-205) (B.Sc-III)",
+    "Advanced Linear Algebra, (MA-401) (M.Sc.-I)",
+    "Introduction to Dynamic Meteorology, (MA-611) (Ph. D)"
+   ]
+  },
+  {
+   "term": "2023-24 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (M.Sc.-II)",
+    "Introduction to Partial Differential Equations (MT-202) (B.Sc -IV)",
+    "Mathematics-II (Biotech. & Food Tech.) (MA-104&FT-MA-102) B.Tech.+M.Tech./MBA (Bio t. -II)",
+    "PDE Lab (MT-210) (B.Sc -IV)",
+    "Data Assimilation, Methods and applications (MA-632) (Ph.D)"
+   ]
+  },
+  {
+   "term": "2023-24 Odd Semester",
+   "courses": [
+    "Linear Algebra (MA401) (MSc)",
+    "Multivariate Calculus (MT205) (BSc)",
+    "Multivariate Calculus Lab (BSc)",
+    "Mathematics-II (Biotech.) (MA-104) (B.Tech.+M.Tech./MBA (Biot-I)"
+   ]
+  },
+  {
+   "term": "2022-23 Odd Semester",
+   "courses": [
+    "Mathematics-I (MA-103) (B.Tech.+M.Tech./MBA (Biotech.)",
+    "Algebra (MT-103) (BSc -I)",
+    "Linear Algebra (MA401) (MSc -I)"
+   ]
+  },
+  {
+   "term": "2022-23 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (MSc -II)",
+    "Introduction to Partial Differential Equations (MT-202) (B.Sc-II)",
+    "Mathematics-II (MA-104) (B.Tech.+M.Tech./MBA Biotech/Foodtech)",
+    "PDE lab (MT-210) (B.Sc-I)"
+   ]
+  },
+  {
+   "term": "2021-22 Odd Semester",
+   "courses": [
+    "Linear Algebra (MA-401) M.Sc-I",
+    "Multivariate Calculus (MT-205) (B.Sc-III)",
+    "Calculus (MT-101) (B.Sc-I)",
+    "Calculus Lab (MT-105) (B.Sc-I)"
+   ]
+  },
+  {
+   "term": "2021-22 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (M.Sc-II)",
+    "Introduction to Partial Differential Equations (MT-202) (B.Sc -IV)",
+    "Numerical solution of ODE and PDE using MATLAB (MA-506) (M.Sc-IV)",
+    "PDE lab (MT-210) (B.Sc)"
+   ]
+  },
+  {
+   "term": "2020-21 Odd Semester",
+   "courses": [
+    "Linear Algebra (MA401) M.Sc",
+    "Multivariate Calculus (MT205) (B.Sc)",
+    "Calculus (MT101) (B.Sc)",
+    "Calculus Lab (MT105) (B.Sc)",
+    "Meteorology (MA611) (PhD)"
+   ]
+  },
+  {
+   "term": "2020-21 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (M.Sc-I)",
+    "Numerical solution of ODE and PDE using MATLAB (MA506) (M.Sc-IV)",
+    "Weather Forecasting (MA322) (B.Sc-IV)"
+   ]
+  },
+  {
+   "term": "2019-20 Odd Semester",
+   "courses": [
+    "Linear Algebra (MA401) (M.Sc-I)",
+    "Introduction to Real Analysis (MA211) (B.Sc-III)",
+    "Mathematics Lab-I (B.Sc-I)"
+   ]
+  },
+  {
+   "term": "2019-20 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) M.Sc-IV",
+    "Numerical solution of ODE and PDE using MATLAB (MA515) (M.Sc-IV, PhD)",
+    "Weather Forecasting (MA322) (B.Sc-IV)",
+    "Research Methodology (AS601) (PhD)"
+   ]
+  },
+  {
+   "term": "2018-19 Odd Semester",
+   "courses": [
+    "Numerical solution of ODE and PDE (MA515) (M.Sc-III)",
+    "Numerical solution of ODE and PDE Lab (MA521) (M.Sc-III)",
+    "Introduction to Real Analysis (MA211) (B.Sc-III)"
+   ]
+  },
+  {
+   "term": "2018-19 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (M.Sc)",
+    "Algebra and Matrices (MA116) (B.Sc-II)",
+    "ODE and PDE Lab (MA212L) (B.Sc.-IV)"
+   ]
+  },
+  {
+   "term": "2017-18 Odd Semester",
+   "courses": [
+    "Numerical solution of ODE and PDE (MA515) (M.Sc-III)",
+    "Numerical solution of ODE and PDE Lab (MA521) (M.Sc-III)",
+    "Real Analysis (MA-405) (M.Sc-I)",
+    "Introduction to Real Analysis (MA211) (B.Sc-III)"
+   ]
+  },
+  {
+   "term": "2017-18 Even Semester",
+   "courses": [
+    "Measure and Integration (MA558) (M.Sc-IV)",
+    "Partial Differential Equations (MA-408) (M.Sc-II)",
+    "Numerical and Statistical Techniques (MA-202) (B.Tech.+M.Tech./MBA (CSE/ ECE -IV)"
+   ]
+  },
+  {
+   "term": "2016-17 Odd Semester",
+   "courses": [
+    "Numerical solution of ODE and PDE (MA515) (M.Sc-III)",
+    "Real Analysis (MA-405) (M.Sc-I)",
+    "Numerical solution of ODE and PDE Lab (MA521) (M.Sc-III)",
+    "Engineering Math-I (MA-101) (B.Tech.+M.Tech./MBA (IT-I))"
+   ]
+  },
+  {
+   "term": "2016-17 Even Semester",
+   "courses": [
+    "Topology (MA508) (M.Sc-IV)",
+    "Partial Differential Equations (MA-408) (M.Sc-I)",
+    "Calculus-II (MA-116) (BSc-II)",
+    "Statistical Tech. in Food Sciences (MA421) (M.Sc-IV)"
+   ]
+  },
+  {
+   "term": "2015-16 Odd Semester",
+   "courses": [
+    "Linear Algebra (MA-401) M.Sc-III",
+    "Numerical solution of ODE and PDE (MA-515) M.Sc-III",
+    "Engineering Math-I (MA-101) B.Tech.+M.Tech./MBA (CSE-I)"
+   ]
+  },
+  {
+   "term": "2015-16 Even Semester",
+   "courses": [
+    "Partial Differential Equations (MA-408) (M.Sc-II)",
+    "Introduction to MATLAB (MA-421) (M.Sc-Food Science)",
+    "Quantitative Tech. (MA-202) (B.Tech.+M.Tech./MBA (CSE/ECE-IV))"
+   ]
+  },
+  {
+   "term": "2014-15 Odd Semester",
+   "courses": [
+    "Foundation in Maths (MA-107) (M.Tech.-I (Biotech))",
+    "Probability and Statistics (MA-501) (M.Sc-III)",
+    "Engineering Math-III (MA-201) (B.Tech.+M.Tech./MBA (EE/CE-III))"
+   ]
+  },
+  {
+   "term": "2014-15 Even Semester",
+   "courses": [
+    "Numerical solution to PDE (MA-502) (M.Sc- IV)",
+    "Quantitative Techniques (MA-202) (B.Tech.+M.Tech./MBA (CE/EE-IV))"
+   ]
+  },
+  {
+   "term": "2013-14 Odd Semester",
+   "courses": [
+    "Foundation in Maths (MA-107) (M.Tech.-I (Biotechnology))",
+    "Numerical Methods and Computation with Lab (MA-409) (M.Sc-I)",
+    "Statistical Methods (FT501/FS-501)* * (M.Sc-I &M.Tech-I)",
+    "Quantitative Techniques (MA-201)** ****(**B.Tech.+M.Tech./MBA** **(CSE-IV))",
+    "Research Methodology (AS-601) (PhD Students: Phy. Chem.&Maths)"
+   ]
+  },
+  {
+   "term": "2013-14 Even Semester",
+   "courses": [
+    "Computation Fluid Dynamics (MA-006) (Ph.D)",
+    "Numerical solution to PDE (MA-502, MA-612) (M.Sc.-IV, Ph.D-II)",
+    "Numerical Methods (MA-202) (B.Tech.+M.Tech./MBA (CE-IV))"
+   ]
+  },
+  {
+   "term": "2012-13 Odd Semester",
+   "courses": [
+    "Numerical Methods and Computation (MA-409) (M.Sc-I)",
+    "Quantitative Techniques (MA-201) (B.Tech.+M.Tech./MBA (Biotech-I/EE-III))",
+    "Foundation in Maths (MA-107) (M.Tech.-I (Biotechnology))"
+   ]
+  },
+  {
+   "term": "2012-13 Even Semester",
+   "courses": [
+    "Statistical Methods (MA108) (M.Tech-II (Biotech.))",
+    "Complex Analysis (MA-410) (M.Sc-I)",
+    "Numerical and Statistical Techniques (MA-202) (B.Tech.+M.Tech./MBA (CE/ME-II))"
+   ]
+  },
+  {
+   "term": "2011-12 Odd Semester",
+   "courses": [
+    "Probability and Statistics (MA-501) (M.Tech.(EE-I))",
+    "Engineering Math-I (MA-101) (B.Tech.+M.Tech/MBA (CE-I, Sec-A, sec-B)"
+   ]
+  },
+  {
+   "term": "2011-12 Even Semester",
+   "courses": [
+    "Engineering Math-II (MA-102) (BTech + M.Tech./MBA (ME-I, Sec-A, Sec-B)"
+   ]
+  },
+  {
+   "term": "2010-11 Odd Semester",
+   "courses": [
+    "Mathematics-I (MA-101) (B.Tech.+M.Tech./MBA (CSE/ECE/Biotech/ME/EE-I))"
+   ]
+  },
+  {
+   "term": "2010-11 Even Semester",
+   "courses": [
+    "Mathematics-II (MA-102) (B.Tech. + M. Tech./MBA-I (Three sections: CSE/ECE/EE(T))"
+   ]
+  }
+ ],
+ "vacancyNote": {
+  "piEmail": "sushil.kumar@gbu.ac.in",
+  "labEmail": "projectere2023@gmail.com"
+ }
+}
