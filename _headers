@@ -1,0 +1,18 @@
+# Cloudflare Pages response headers. (GitHub Pages ignores this file; admin/index.html carries the same CSP as a <meta> tag.)
+# The public site keeps its own CSP <meta> tag untouched; these add to it, never relax it.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+
+/content/*
+  Cache-Control: no-cache
+
+/admin/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self' https://api.github.com https://www.githubstatus.com; worker-src 'self' blob:; media-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Cross-Origin-Resource-Policy: same-origin
+  Cache-Control: private, no-cache
+  X-Robots-Tag: noindex, nofollow

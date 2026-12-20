@@ -1,0 +1,8 @@
+---
+pagetitle: "Academic Profile"
+---
+
+```{=html}
+<main id="app"></main>
+<footer id="foot"></footer>
+```

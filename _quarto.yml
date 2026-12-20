@@ -1,0 +1,28 @@
+project:
+  type: website
+  post-render: scripts/clean.py
+  output-dir: _site
+  # Copied verbatim, never rendered or altered by Quarto
+  resources:
+    - admin/**
+    - content/**
+    - assets/**
+    - data/**
+    - _headers
+
+execute:
+  freeze: auto          # re-run code cells only when their source changes (this site has none yet)
+
+format:
+  html:
+    theme: none
+    minimal: true       # no Bootstrap / Quarto JS: the site keeps its own CSS and code
+    title-block-style: none
+    include-in-header: _includes/head.html
+    include-before-body: _includes/body-top.html
+    include-after-body: _includes/scripts.html
+    lang: en
+    template-partials:
+      - _includes/title-block.html
+      - _includes/styles.html
+      - _includes/metadata.html
