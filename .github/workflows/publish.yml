@@ -58,6 +58,15 @@ jobs:
           version: 1.11.9                                               # the version this site was tested with
       - name: Render with Quarto
         run: quarto render
+      - name: Stamp the "Last updated" date (built copy only, not the repository)
+        run: |
+          python3 - <<'PY'
+          import json, datetime, pathlib
+          p = pathlib.Path("_site/data/site.json")
+          d = json.loads(p.read_text(encoding="utf-8"))
+          d["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          p.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+          PY
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
         with:
           path: _site
