@@ -5,7 +5,7 @@ backend:
   name: github
   repo: drsushilkumar76/drsushilkumar76.github.io
   branch: main
-  base_url: https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev   # <- replace after Step 3 (your Worker address, no trailing slash)
+  base_url: https://sveltia-cms-auth.drsushilkumar159-b1a.workers.dev   # <- replace after Step 3 (your Worker address, no trailing slash)
 
 # ── Workflow ───────────────────────────────────────────────────────────────
 #  editorial_workflow : every change becomes a branch + Pull Request (draft → in review → ready)
