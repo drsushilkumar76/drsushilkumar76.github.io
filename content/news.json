@@ -2,19 +2,33 @@
   "news": [
     {
       "date": "Jan 2026",
-      "text": "Nitin Lohan defended his Ph.D. thesis (31 January 2026)."
+      "text": "Nitin Lohan defended his Ph.D. thesis (31 January 2026).",
+      "more": "",
+      "url": ""
     },
     {
       "date": "Nov 2025",
-      "text": "New project started (28 November 2025): thunderstorm activities in Uttar Pradesh using numerical modelling and AI/ML, funded by CSTUP."
+      "text": "New project started (28 November 2025): thunderstorm activities in Uttar Pradesh using numerical modelling and AI/ML, funded by CSTUP.",
+      "more": "",
+      "url": ""
     },
     {
       "date": "May 2025",
-      "text": "Monsoon Mission-III project on heavy precipitation events started, sponsored by IITM, Ministry of Earth Sciences."
+      "text": "Monsoon Mission-III project on heavy precipitation events started, sponsored by IITM, Ministry of Earth Sciences.",
+      "more": "",
+      "url": ""
     },
     {
       "date": "Jan 2025",
-      "text": "Convener and Track Chair, IC3ECSBHI 2025 (IEEE), 16–18 January 2025."
+      "text": "Convener and Track Chair, IC3ECSBHI 2025 (IEEE), 16–18 January 2025.",
+      "more": "",
+      "url": ""
+    },
+    {
+      "date": "Dec 2026",
+      "text": "Mathematics Day",
+      "more": "National Mathematics Day (December 22) honors the birth anniversary of Srinivasa Ramanujan and celebrates the beauty of logical inquiry. From foundational proofs to modern science and climate modeling, mathematics shapes how we understand and solve the world.",
+      "url": ""
     }
   ]
 }
