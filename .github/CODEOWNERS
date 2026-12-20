@@ -1,0 +1,11 @@
+# Any change to code, workflows, the admin bundle or base data needs the owner's review.
+/.github/        @drsushilkumar76
+/admin/          @drsushilkumar76
+/_headers        @drsushilkumar76
+/index.qmd       @drsushilkumar76
+/_quarto.yml     @drsushilkumar76
+/_includes/      @drsushilkumar76
+/scripts/        @drsushilkumar76
+/assets/js/      @drsushilkumar76
+/assets/site.css @drsushilkumar76
+/data/           @drsushilkumar76
