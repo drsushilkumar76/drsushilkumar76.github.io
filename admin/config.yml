@@ -1,0 +1,164 @@
+# Sveltia CMS configuration: academic publications
+# Hardened revision: every original field, label, pattern and limit is kept as-is.
+# Lines marked  # [added]  are the only additions (stricter URL patterns).
+backend:
+  name: github
+  repo: drsushilkumar76/drsushilkumar76.github.io
+  branch: main
+  base_url: https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev   # <- replace after Step 3 (your Worker address, no trailing slash)
+
+# ── Workflow ───────────────────────────────────────────────────────────────
+#  editorial_workflow : every change becomes a branch + Pull Request (draft → in review → ready)
+#  simple             : saves commit straight to `main` (solo use)
+publish_mode: editorial_workflow
+
+site_url: https://drsushilkumar76.github.io/   
+display_url: https://drsushilkumar76.github.io/
+locale: en
+
+# ── Media policy ───────────────────────────────────────────────────────────
+media_folder: assets/uploads
+public_folder: assets/uploads        # relative, so it works for user sites and project sites
+media_libraries:
+  default:
+    config:
+      max_file_size: 10485760        # 10 MB; CI enforces the same limit (see .github/workflows)
+      slugify_filename: true         # a-z 0-9 - only in file names
+
+collections:
+  - name: publications
+    label: Publications
+    icon: menu_book
+    files:
+      - name: publications
+        label: Publication list
+        file: content/publications.json
+        format: json
+        fields:
+          - label: Publications
+            name: publications
+            widget: list
+            label_singular: Publication
+            summary: "{{fields.year}} · {{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Authors, name: authors, widget: string, required: false, hint: "As cited, e.g. S. Kumar, A. Sharma, R. Gupta" }
+              - { label: Venue / Journal, name: venue, widget: string, required: false }
+              - { label: Volume / issue / pages, name: details, widget: string, required: false, hint: "e.g. Vol. 30, No. 5, pp. 392–402" }
+              - { label: Year, name: year, widget: string, pattern: ['^\d{4}$', "Enter a four-digit year"], hint: "Publications are grouped and sorted by this value" }
+              - { label: Type, name: type, widget: select, options: [Journal, Book, Conference], default: Journal }
+              - { label: Role, name: role, widget: string, required: false, hint: "e.g. First author, Co-author" }
+              - { label: Abstract, name: abstract, widget: text, required: false }
+              - { label: BibTeX, name: bibtex, widget: text, required: false, hint: "Paste the full @article{...} entry" }
+              - { label: DOI, name: doi, widget: string, required: false, pattern: ['^(10\.\d{4,9}/\S+|https://doi\.org/10\.\S+)$', "Use 10.xxxx/yyyy or https://doi.org/10.xxxx/yyyy"] }
+              - { label: Publisher link, name: url, widget: string, required: false, pattern: ['^https://\S+$', "Must start with https://"] }
+              - { label: PDF, name: pdf, widget: file, required: false, accept: ".pdf", media_library: { config: { max_file_size: 10485760 } }, hint: "PDF only, max 10 MB. Check the publisher's self-archiving policy first." }
+
+  - name: news
+    label: News
+    icon: newspaper
+    files:
+      - name: news
+        label: News items
+        file: content/news.json
+        format: json
+        fields:
+          - label: News
+            name: news
+            widget: list
+            label_singular: News item
+            summary: "{{fields.date}} · {{fields.text}}"
+            fields:
+              - { label: Date, name: date, widget: string, hint: "e.g. Jan 2026" }
+              - { label: Headline, name: text, widget: string }
+              - { label: Details, name: more, widget: text, required: false }
+              - { label: Link, name: url, widget: string, required: false, pattern: ['^https://\S+$', "Must start with https://"] }
+
+  - name: collaborators
+    label: Collaborators
+    icon: groups
+    files:
+      - name: collaborators
+        label: Collaborators
+        file: content/collaborators.json
+        format: json
+        fields:
+          - label: Collaborators
+            name: collaborators
+            widget: list
+            label_singular: Collaborator
+            summary: "{{fields.name}} · {{fields.institution}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Designation, name: designation, widget: string, required: false, hint: "e.g. Scientist ‘G’" }
+              - { label: Institution, name: institution, widget: string }
+              - { label: Address, name: address, widget: text, required: false }
+              - { label: Institution website, name: url, widget: string, required: false, pattern: ['^https://\S+$', "Must start with https://"] }
+
+  - name: announcements
+    label: Announcements
+    icon: campaign
+    files:
+      - name: announcements
+        label: Announcements (notification bar + highlighted card)
+        file: content/announcements.json
+        format: json
+        fields:
+          - label: Announcements
+            name: announcements
+            widget: list
+            label_singular: Announcement
+            summary: "{{fields.tag}} · {{fields.text}}"
+            fields:
+              - { label: Tag, name: tag, widget: string, hint: "Short label, e.g. NEW BEGINNING" }
+              - { label: Text, name: text, widget: text }
+              - { label: Link, name: url, widget: string, required: false, pattern: ['^https://\S+$', "Must start with https://"] }
+              - { label: Show from, name: start, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false, hint: "Empty = immediately" }
+              - { label: Hide after, name: end, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false, hint: "Empty = never expires" }
+              - { label: Highlight card on homepage, name: highlight, widget: boolean, default: true }
+              - { label: Scroll in the notification bar, name: ticker, widget: boolean, default: true }
+
+  - name: gallery
+    label: Gallery
+    icon: photo_library
+    files:
+      - name: gallery
+        label: Gallery photos
+        file: content/gallery.json
+        format: json
+        fields:
+          - label: Photos
+            name: gallery
+            widget: list
+            label_singular: Photo
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: Photo, name: img, widget: image, accept: ".png,.jpg,.jpeg,.webp", hint: "Max 10 MB; ideally under 300 KB" }
+              - { label: Caption (also the image description for screen readers), name: caption, widget: string }
+
+  - name: settings
+    label: Contact & settings
+    icon: settings
+    files:
+      - name: site
+        label: Contact details
+        file: content/site.json
+        format: json
+        fields:
+          - label: Contact
+            name: contact
+            widget: object
+            fields:
+              - { label: Email (shown on every page), name: email, widget: string, pattern: ['^[^@\s]+@[^@\s]+\.[^@\s]+$', "Enter a valid email address"] }
+              - { label: Phone, name: phone, widget: string, required: false }
+              - { label: Address, name: address, widget: text, required: false, hint: "One line each: lab, department, school, university, street, city and district, state, country" }
+              - { label: Institution, name: institution, widget: string, required: false }
+              - { label: Institution website, name: website, widget: string, required: false, pattern: ['^https://\S+$', "Must start with https://"] }  # [added]
+              - label: Academic profile links
+                name: links
+                widget: list
+                required: false
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: URL, name: url, widget: string, pattern: ['^https://\S+$', "Must start with https://"] }
+              - { label: Principal Investigator email (Projects page), name: piEmail, widget: string, required: false, pattern: ['^[^@\s]+@[^@\s]+\.[^@\s]+$', "Enter a valid email address"] }  # [added]
