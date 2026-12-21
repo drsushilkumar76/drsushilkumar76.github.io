@@ -173,7 +173,7 @@ const an = D.announcement || {}; if (an.text) { const e = $("#an"); e.hidden = f
 const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-IN", { dateStyle: "long", timeStyle: "short" }); } catch (e) { return ""; } };
 $("#foot").innerHTML = `<div class="fg"><div><div class="fl">${p.logo ? `<img src="${esc(p.logo)}" alt="">` : ""}${p.gbuLogo ? `<img src="${esc(p.gbuLogo)}" alt="">` : ""}</div><h3>${esc(p.group)}</h3><p class="fin">${[...(p.dept || "").split(/,\s*/), p.inst].filter(Boolean).map(esc).join("<br>")}</p></div>
 <div><h3>Contact us</h3><p>${c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a><br>` : ""}${c.phone ? esc(c.phone) + "<br>" : ""}${addr(c.address)}</p></div></div>
-<div class="fb"><span>© ${new Date().getFullYear()} ${esc(p.name)} · ${esc(p.group)}</span><span>Last updated: ${D.updated ? fmt(D.updated) : ph}</span><button type="button" class="vl" id="rc" aria-pressed="false">Reading comfort: left-align text</button><a href="#sitemap">Sitemap</a><a href="admin/" rel="noopener">Admin sign in</a></div>
+<div class="fb"><span>© ${new Date().getFullYear()} ${esc(p.name)} · ${esc(p.group)}</span><span>Last updated: ${D.updated ? fmt(D.updated) : ph}</span><span>Website created by Meena Rautela</span><button type="button" class="vl" id="rc" aria-pressed="false">Reading comfort: left-align text</button><a href="#sitemap">Sitemap</a><a href="admin/" rel="noopener">Admin sign in</a></div>
 <div class="legal"><a href="#terms">Terms and Conditions</a><a href="#privacy">Privacy Policy</a><a href="#cookies">Cookie and Tracking Disclaimer</a></div>`;
 
 /* scholar profile pop-up */
