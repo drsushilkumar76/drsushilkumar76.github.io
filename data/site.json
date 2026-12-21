@@ -29,7 +29,6 @@
    "Faculty, Galgotia College of Engineering & Technology (GCET), Greater Noida",
    "Faculty, Jaypee Institue of Information Technology (JIIT), Noida"
   ],
-  "awards": [],
   "memberships": [
    "Life Member, Indian Society of Industrial and Applied Mathematics (ISIAM)",
    "Life Member, Indian Academy for Mathematical Modeling and Simulation (IAMMS)",
@@ -592,12 +591,6 @@
   "title": "Group meeting",
   "when": "Every Saturday, 11:00 am",
   "text": "The M2L group meeting is held every Saturday at 11:00 am."
- },
- "scholar": {
-  "url": "https://scholar.google.com/citations?user=-tdtNI8AAAAJ&hl=en",
-  "cites": "1,826",
-  "h": "18",
-  "i10": "59"
  },
  "facilities": [
   {
